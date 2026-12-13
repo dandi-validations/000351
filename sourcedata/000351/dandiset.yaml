@@ -1,0 +1,163 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.3/context.json
+about:
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_56
+  name: Nucleus accumbens
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0ab70
+  name: pavlovian conditioning
+  schemaKey: GenericType
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Jeong, Huijeong; Taylor, Annie; Floeder, Joseph R ; Lohmann, Martin; Mihalas,
+  Stefan; Wu, Brenda; Zhou, Mingkang; Burke, Dennis A; K Namboodiri, Vijay Mohan (2026)
+  Jeong et al (2022) Mesolimbic dopamine release conveys causal associations (Version
+  draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000351/draft
+contributor:
+- affiliation:
+  - name: University of California, San Francisco
+    schemaKey: Affiliation
+  email: huijeong.jeong@ucsf.edu
+  identifier: 0000-0003-1219-4191
+  includeInCitation: true
+  name: Jeong, Huijeong
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - name: University of California, San Francisco
+    schemaKey: Affiliation
+  email: Annie.Taylor@ucsf.edu
+  identifier: 0000-0002-2496-9815
+  includeInCitation: true
+  name: Taylor, Annie
+  roleName: []
+  schemaKey: Person
+- affiliation:
+  - name: University of California, San Francisco
+    schemaKey: Affiliation
+  email: Joey.Floeder@ucsf.edu
+  identifier: 0000-0002-6800-7730
+  includeInCitation: true
+  name: 'Floeder, Joseph R '
+  roleName: []
+  schemaKey: Person
+- affiliation:
+  - name: Allen Institute for Brain Science
+    schemaKey: Affiliation
+  email: martin.lohmann@alleninstitute.org
+  includeInCitation: true
+  name: Lohmann, Martin
+  roleName: []
+  schemaKey: Person
+- affiliation:
+  - name: Allen Institute for Brain Science
+    schemaKey: Affiliation
+  email: stefan.mihalas@gmail.com
+  identifier: 0000-0002-2629-7100
+  includeInCitation: true
+  name: Mihalas, Stefan
+  roleName: []
+  schemaKey: Person
+- affiliation:
+  - name: University of California, San Francisco
+    schemaKey: Affiliation
+  email: Brenda.Wu@ucsf.edu
+  identifier: 0000-0003-4921-8628
+  includeInCitation: true
+  name: Wu, Brenda
+  roleName: []
+  schemaKey: Person
+- affiliation:
+  - name: University of California, San Francisco
+    schemaKey: Affiliation
+  email: Mingkang.Zhou@ucsf.edu
+  identifier: 0000-0001-7551-7256
+  includeInCitation: true
+  name: Zhou, Mingkang
+  roleName: []
+  schemaKey: Person
+- affiliation:
+  - name: University of California, San Francisco
+    schemaKey: Affiliation
+  email: Dennis.Burke@ucsf.edu
+  identifier: 0000-0002-7515-4093
+  includeInCitation: true
+  name: Burke, Dennis A
+  roleName: []
+  schemaKey: Person
+- affiliation:
+  - name: University of California, San Francisco
+    schemaKey: Affiliation
+  email: vijaymohan.knamboodiri@ucsf.edu
+  identifier: 0000-0002-6674-610X
+  includeInCitation: true
+  name: K Namboodiri, Vijay Mohan
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+- awardNumber: R00MH118422, R01MH129582
+  contactPoint: []
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- contactPoint: []
+  includeInCitation: false
+  name: Scott Alan Myers Endowed Professorship
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: T32NS115706
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2022-11-04T18:47:21.880790+00:00'
+description: 'This dataset includes fiber photometry (NAcc) and behavioral data from
+  Jeong et al., 2022: "Mesolimbic dopamine release conveys causal associations". Animals
+  names and session numbers used for each figure can be found from ''Subject and session
+  information'' in Related resource.'
+ethicsApproval: []
+id: DANDI:000351/draft
+identifier: DANDI:000351
+keywords:
+- dopamine release
+- mesolimbic dopamine
+- causal associations
+- fiber photometry
+- cue-reward learning
+- reward prediction error
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000351/versions/draft/assets/
+name: Jeong et al (2022) Mesolimbic dopamine release conveys causal associations
+protocol: []
+relatedResource:
+- name: Subject and session information
+  relation: dcite:IsSupplementedBy
+  repository: Google spreadsheet
+  schemaKey: Resource
+  url: https://docs.google.com/spreadsheets/d/1pmpQ5JFhg4Q7h18DQYifjNrW17HtaoPHBt2vJF4mxiU/edit#gid=0
+- identifier: doi:10.1126/science.abq6740
+  name: Mesolimbic dopamine release conveys causal associations
+  relation: dcite:IsDescribedBy
+  repository: Science
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1126/science.abq6740
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.3
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000351/draft
+version: draft
+wasGeneratedBy: []
