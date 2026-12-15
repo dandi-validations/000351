@@ -1,0 +1,460 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:23:27,379 [    INFO] Validating 428 files
+2026-12-15 02:23:40,138 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:41,010 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:41,286 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:41,287 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:41,469 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:41,863 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:41,927 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:43,586 [    INFO] [1/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day12.nwb: 2 issues
+2026-12-15 02:23:43,658 [    INFO] [2/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day14-learned.nwb: 2 issues
+2026-12-15 02:23:46,218 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:46,763 [    INFO] [3/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-15 02:23:47,777 [    INFO] [4/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day6-Pavlovian.nwb: 2 issues
+2026-12-15 02:23:48,920 [    INFO] [5/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day1.nwb: 2 issues
+2026-12-15 02:23:51,306 [    INFO] [6/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-15 02:23:51,483 [    INFO] [7/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-15 02:23:51,888 [    INFO] [8/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-15 02:32:59,009 [    INFO] [9/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-15 02:33:04,997 [    INFO] [10/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day7.nwb: 2 issues
+2026-12-15 02:33:05,897 [    INFO] [11/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day47-Poisson-cue.nwb: OK
+2026-12-15 02:33:06,094 [    INFO] [12/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day21.nwb: 2 issues
+2026-12-15 02:33:06,102 [    INFO] [13/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day8.nwb: 2 issues
+2026-12-15 02:33:06,189 [    INFO] [14/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day3.nwb: 2 issues
+2026-12-15 02:33:06,309 [    INFO] [15/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day41.nwb: OK
+2026-12-15 02:33:06,351 [    INFO] [16/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day17.nwb: 2 issues
+2026-12-15 02:33:10,267 [    INFO] [17/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day13.nwb: 2 issues
+2026-12-15 02:33:18,985 [    INFO] [18/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day43-extinction.nwb: OK
+2026-12-15 02:33:25,666 [    INFO] [19/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day25.nwb: 2 issues
+2026-12-15 02:33:26,502 [    INFO] [20/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day22.nwb: 2 issues
+2026-12-15 02:33:26,609 [    INFO] [21/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day48.nwb: OK
+2026-12-15 02:33:26,675 [    INFO] [22/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day44.nwb: OK
+2026-12-15 02:33:26,748 [    INFO] [23/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day50.nwb: OK
+2026-12-15 02:33:26,801 [    INFO] [24/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day10.nwb: 2 issues
+2026-12-15 02:33:26,819 [    INFO] [25/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day26.nwb: 2 issues
+2026-12-15 02:33:29,893 [    INFO] [26/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day29.nwb: OK
+2026-12-15 02:33:32,851 [    INFO] [27/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day2.nwb: 2 issues
+2026-12-15 02:33:33,222 [    INFO] [28/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day28.nwb: OK
+2026-12-15 02:33:33,224 [    INFO] [29/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day23.nwb: 2 issues
+2026-12-15 02:33:33,414 [    INFO] [30/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day27.nwb: OK
+2026-12-15 02:33:33,683 [    INFO] [31/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day11.nwb: 2 issues
+2026-12-15 02:33:35,661 [    INFO] [32/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day6.nwb: 2 issues
+2026-12-15 02:33:37,277 [    INFO] [33/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day9.nwb: 2 issues
+2026-12-15 02:33:38,408 [    INFO] [34/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day24-8s-bgd6s.nwb: 2 issues
+2026-12-15 02:33:43,158 [    INFO] [35/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day19.nwb: 2 issues
+2026-12-15 02:33:43,200 [    INFO] [36/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day40-8s.nwb: OK
+2026-12-15 02:33:43,298 [    INFO] [37/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day42.nwb: OK
+2026-12-15 02:33:43,605 [    INFO] [38/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day20-8s.nwb: 2 issues
+2026-12-15 02:33:43,905 [    INFO] [39/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day15.nwb: 2 issues
+2026-12-15 02:33:49,174 [    INFO] [40/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day49.nwb: OK
+2026-12-15 02:33:54,546 [    INFO] [41/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day2-30.nwb: OK
+2026-12-15 02:33:54,756 [    INFO] [42/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day6-12.nwb: OK
+2026-12-15 02:33:54,812 [    INFO] [43/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day3-6.nwb: OK
+2026-12-15 02:33:54,909 [    INFO] [44/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day1-30.nwb: OK
+2026-12-15 02:33:55,108 [    INFO] [45/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day5-12.nwb: OK
+2026-12-15 02:33:55,699 [    INFO] [46/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day16.nwb: 2 issues
+2026-12-15 02:33:56,036 [    INFO] [47/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day5.nwb: 2 issues
+2026-12-15 02:33:56,124 [    INFO] [48/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day18.nwb: 2 issues
+2026-12-15 02:33:58,442 [    INFO] [49/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day4-6.nwb: OK
+2026-12-15 02:34:05,463 [    INFO] [50/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day3.nwb: 2 issues
+2026-12-15 02:34:07,172 [    INFO] [51/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day1-RandomRewards.nwb: 2 issues
+2026-12-15 02:34:09,280 [    INFO] [52/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-15 02:34:10,687 [    INFO] [53/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-15 02:34:10,749 [    INFO] [54/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day6.nwb: 2 issues
+2026-12-15 02:34:11,636 [    INFO] [55/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day7-Pavlovian.nwb: 1 issue
+2026-12-15 02:34:12,459 [    INFO] [56/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-15 02:45:33,142 [    INFO] [57/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-15 02:45:38,326 [    INFO] [58/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day8.nwb: 2 issues
+2026-12-15 02:45:38,652 [    INFO] [59/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day2.nwb: 2 issues
+2026-12-15 02:45:38,951 [    INFO] [60/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day7.nwb: 2 issues
+2026-12-15 02:45:39,280 [    INFO] [61/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day4.nwb: 2 issues
+2026-12-15 02:45:39,544 [    INFO] [62/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day5.nwb: 2 issues
+2026-12-15 02:46:05,010 [    INFO] [63/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-15 02:46:09,262 [    INFO] [64/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day6-6.nwb: OK
+2026-12-15 02:46:09,686 [    INFO] [65/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day5-6.nwb: OK
+2026-12-15 02:46:09,871 [    INFO] [66/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day2-30.nwb: OK
+2026-12-15 02:46:09,981 [    INFO] [67/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day4-12.nwb: OK
+2026-12-15 02:46:10,080 [    INFO] [68/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day3-12.nwb: OK
+2026-12-15 02:46:10,101 [    INFO] [69/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day1-30.nwb: OK
+2026-12-15 02:46:12,290 [    INFO] [70/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day1.nwb: 1 issue
+2026-12-15 02:46:13,912 [    INFO] [71/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-15 02:46:18,479 [    INFO] [72/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day1-RandomRewards.nwb: 2 issues
+2026-12-15 02:46:24,076 [    INFO] [73/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day9-Pavlovian.nwb: 1 issue
+2026-12-15 02:46:25,587 [    INFO] [74/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day7-Pavlovian.nwb: 1 issue
+2026-12-15 02:46:25,778 [    INFO] [75/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day10-Pavlovian.nwb: 1 issue
+2026-12-15 02:46:27,465 [    INFO] [76/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-15 02:46:27,943 [    INFO] [77/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day8-Pavlovian.nwb: 1 issue
+2026-12-15 02:46:28,244 [    INFO] [78/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-15 02:46:34,153 [    INFO] [79/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-15 02:46:35,474 [    INFO] [80/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-15 02:46:39,310 [    INFO] [81/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-15 02:46:41,973 [    INFO] [82/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-15 02:55:46,462 [    INFO] [83/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-15 02:55:57,626 [    INFO] [84/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-15 02:56:01,046 [    INFO] [85/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-15 02:56:01,264 [    INFO] [86/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-15 02:56:01,410 [    INFO] [87/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-15 02:56:02,185 [    INFO] [88/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-15 02:56:03,290 [    INFO] [89/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-15 02:56:10,454 [    INFO] [90/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-15 02:56:13,418 [    INFO] [91/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-15 02:56:15,752 [    INFO] [92/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-15 02:56:16,721 [    INFO] [93/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day7-Pavlovian.nwb: 1 issue
+2026-12-15 03:04:06,270 [    INFO] [94/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-15 03:05:46,475 [    INFO] [95/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-15 03:05:58,710 [    INFO] [96/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-15 03:06:41,504 [    INFO] [97/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-15 03:06:47,777 [    INFO] [98/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day27.nwb: 2 issues
+2026-12-15 03:06:48,198 [    INFO] [99/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day28-8s-bgd6s.nwb: 2 issues
+2026-12-15 03:06:48,770 [    INFO] [100/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day32.nwb: 2 issues
+2026-12-15 03:06:49,123 [    INFO] [101/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day21.nwb: 2 issues
+2026-12-15 03:06:49,152 [    INFO] [102/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day63.nwb: 2 issues
+2026-12-15 03:06:49,153 [    INFO] [103/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day4.nwb: 2 issues
+2026-12-15 03:06:50,982 [    INFO] [104/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day26.nwb: 2 issues
+2026-12-15 03:06:54,084 [    INFO] [105/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day38.nwb: 2 issues
+2026-12-15 03:06:55,404 [    INFO] [106/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day2.nwb: 2 issues
+2026-12-15 03:06:55,705 [    INFO] [107/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day30.nwb: 2 issues
+2026-12-15 03:06:55,740 [    INFO] [108/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day18.nwb: 2 issues
+2026-12-15 03:06:55,929 [    INFO] [109/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day25.nwb: 2 issues
+2026-12-15 03:06:56,212 [    INFO] [110/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day23.nwb: 2 issues
+2026-12-15 03:07:00,067 [    INFO] [111/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day14.nwb: 2 issues
+2026-12-15 03:07:05,704 [    INFO] [112/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day67-Poisson-cue.nwb: 2 issues
+2026-12-15 03:07:06,496 [    INFO] [113/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day36.nwb: 2 issues
+2026-12-15 03:07:06,832 [    INFO] [114/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day34.nwb: 2 issues
+2026-12-15 03:07:07,024 [    INFO] [115/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day29.nwb: 2 issues
+2026-12-15 03:07:07,036 [    INFO] [116/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day12.nwb: 2 issues
+2026-12-15 03:07:07,198 [    INFO] [117/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day19.nwb: 2 issues
+2026-12-15 03:07:08,043 [    INFO] [118/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day3.nwb: 2 issues
+2026-12-15 03:07:08,638 [    INFO] [119/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day15.nwb: 2 issues
+2026-12-15 03:07:11,742 [    INFO] [120/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day24-8s.nwb: 2 issues
+2026-12-15 03:07:14,609 [    INFO] [121/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day1.nwb: 2 issues
+2026-12-15 03:07:14,727 [    INFO] [122/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day20.nwb: 2 issues
+2026-12-15 03:07:15,026 [    INFO] [123/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day62.nwb: 2 issues
+2026-12-15 03:07:15,206 [    INFO] [124/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day22.nwb: 2 issues
+2026-12-15 03:07:15,434 [    INFO] [125/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day61-extinction.nwb: 2 issues
+2026-12-15 03:07:15,805 [    INFO] [126/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day17-learned.nwb: 2 issues
+2026-12-15 03:07:16,171 [    INFO] [127/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day13.nwb: 2 issues
+2026-12-15 03:07:18,682 [    INFO] [128/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day5.nwb: 2 issues
+2026-12-15 03:07:20,562 [    INFO] [129/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day35.nwb: 2 issues
+2026-12-15 03:07:21,682 [    INFO] [130/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day59-8s.nwb: 2 issues
+2026-12-15 03:07:21,752 [    INFO] [131/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day33.nwb: 2 issues
+2026-12-15 03:07:22,759 [    INFO] [132/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day60.nwb: 2 issues
+2026-12-15 03:07:22,783 [    INFO] [133/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day7.nwb: 2 issues
+2026-12-15 03:07:22,809 [    INFO] [134/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day37.nwb: 2 issues
+2026-12-15 03:07:22,978 [    INFO] [135/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day6.nwb: 2 issues
+2026-12-15 03:07:34,767 [    INFO] [136/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-15 03:07:35,586 [    INFO] [137/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day7-Pavlovian.nwb: 1 issue
+2026-12-15 03:07:35,712 [    INFO] [138/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day68.nwb: 2 issues
+2026-12-15 03:07:36,212 [    INFO] [139/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-15 03:07:36,671 [    INFO] [140/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day8-Pavlovian.nwb: 1 issue
+2026-12-15 03:07:37,995 [    INFO] [141/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-15 03:07:40,080 [    INFO] [142/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day2-6.nwb: OK
+2026-12-15 03:07:40,163 [    INFO] [143/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day1-6.nwb: OK
+2026-12-15 03:07:40,473 [    INFO] [144/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-15 03:07:42,106 [    INFO] [145/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day3-30.nwb: OK
+2026-12-15 03:07:42,129 [    INFO] [146/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day4-30.nwb: OK
+2026-12-15 03:07:45,817 [    INFO] [147/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-15 03:15:19,819 [    INFO] [148/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-15 03:15:24,377 [    INFO] [149/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day6-12.nwb: OK
+2026-12-15 03:15:24,770 [    INFO] [150/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day5-12.nwb: OK
+2026-12-15 03:15:26,066 [    INFO] [151/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day1.nwb: 2 issues
+2026-12-15 03:15:26,887 [    INFO] [152/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day6.nwb: 2 issues
+2026-12-15 03:15:27,021 [    INFO] [153/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day8.nwb: 2 issues
+2026-12-15 03:15:27,083 [    INFO] [154/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day7.nwb: 2 issues
+2026-12-15 03:15:27,248 [    INFO] [155/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day5.nwb: 2 issues
+2026-12-15 03:15:29,171 [    INFO] [156/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day3.nwb: 2 issues
+2026-12-15 03:15:30,281 [    INFO] [157/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day4.nwb: 2 issues
+2026-12-15 03:15:30,864 [    INFO] [158/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day3.nwb: 2 issues
+2026-12-15 03:15:32,197 [    INFO] [159/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day8.nwb: 2 issues
+2026-12-15 03:15:33,522 [    INFO] [160/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day1.nwb: 2 issues
+2026-12-15 03:15:33,545 [    INFO] [161/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day5.nwb: 2 issues
+2026-12-15 03:15:34,251 [    INFO] [162/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day4.nwb: 2 issues
+2026-12-15 03:15:34,271 [    INFO] [163/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day13.nwb: 2 issues
+2026-12-15 03:15:35,609 [    INFO] [164/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day9.nwb: 2 issues
+2026-12-15 03:15:36,532 [    INFO] [165/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day7.nwb: 2 issues
+2026-12-15 03:15:36,871 [    INFO] [166/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day12.nwb: 2 issues
+2026-12-15 03:15:38,200 [    INFO] [167/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day10.nwb: 2 issues
+2026-12-15 03:15:38,821 [    INFO] [168/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day4-6.nwb: OK
+2026-12-15 03:15:39,767 [    INFO] [169/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day5-30.nwb: OK
+2026-12-15 03:15:39,935 [    INFO] [170/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day2.nwb: 2 issues
+2026-12-15 03:15:40,179 [    INFO] [171/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day6.nwb: 2 issues
+2026-12-15 03:15:40,562 [    INFO] [172/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day3-6.nwb: OK
+2026-12-15 03:15:40,667 [    INFO] [173/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day11.nwb: 2 issues
+2026-12-15 03:15:41,451 [    INFO] [174/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day1-12.nwb: OK
+2026-12-15 03:15:42,295 [    INFO] [175/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day2-12.nwb: OK
+2026-12-15 03:15:43,928 [    INFO] [176/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day6-30.nwb: OK
+2026-12-15 03:15:44,789 [    INFO] [177/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day5-6.nwb: OK
+2026-12-15 03:15:45,270 [    INFO] [178/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day6-6.nwb: OK
+2026-12-15 03:15:46,143 [    INFO] [179/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day2-12.nwb: OK
+2026-12-15 03:15:46,318 [    INFO] [180/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day4-30.nwb: OK
+2026-12-15 03:15:46,496 [    INFO] [181/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day1-12.nwb: OK
+2026-12-15 03:15:46,587 [    INFO] [182/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day3-30.nwb: OK
+2026-12-15 03:15:48,465 [    INFO] [183/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day1-RandomRewards.nwb: 2 issues
+2026-12-15 03:15:49,868 [    INFO] [184/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day4-Pavlovian.nwb: 2 issues
+2026-12-15 03:15:51,003 [    INFO] [185/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day3-Pavlovian.nwb: 2 issues
+2026-12-15 03:15:51,414 [    INFO] [186/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day7-Pavlovian.nwb: 2 issues
+2026-12-15 03:15:52,422 [    INFO] [187/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day2-Pavlovian.nwb: 2 issues
+2026-12-15 03:15:53,071 [    INFO] [188/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day6-Pavlovian.nwb: 2 issues
+2026-12-15 03:15:53,388 [    INFO] [189/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day5-Pavlovian.nwb: 2 issues
+2026-12-15 03:15:59,318 [    INFO] [190/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day7-Pavlovian.nwb: 2 issues
+2026-12-15 03:15:59,608 [    INFO] [191/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day6-Pavlovian.nwb: 2 issues
+2026-12-15 03:16:01,067 [    INFO] [192/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-15 03:16:01,297 [    INFO] [193/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-15 03:16:01,954 [    INFO] [194/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-15 03:16:04,726 [    INFO] [195/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-15 03:16:05,083 [    INFO] [196/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-15 03:16:06,179 [    INFO] [197/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-15 03:16:07,090 [    INFO] [198/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day5-Pavlovian.nwb: 2 issues
+2026-12-15 03:16:07,926 [    INFO] [199/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day4-Pavlovian.nwb: 2 issues
+2026-12-15 03:16:10,902 [    INFO] [200/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day1-RandomRewards.nwb: 2 issues
+2026-12-15 03:16:11,830 [    INFO] [201/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day16.nwb: 2 issues
+2026-12-15 03:16:12,185 [    INFO] [202/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day46-Poisson-cue.nwb: OK
+2026-12-15 03:16:12,361 [    INFO] [203/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day7.nwb: 2 issues
+2026-12-15 03:16:12,691 [    INFO] [204/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day25.nwb: 2 issues
+2026-12-15 03:16:28,102 [    INFO] [205/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day3-Pavlovian.nwb: 2 issues
+2026-12-15 03:16:33,740 [    INFO] [206/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day2.nwb: 2 issues
+2026-12-15 03:16:34,091 [    INFO] [207/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day41.nwb: OK
+2026-12-15 03:16:34,270 [    INFO] [208/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day47.nwb: OK
+2026-12-15 03:16:57,547 [    INFO] [209/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day2-Pavlovian.nwb: 2 issues
+2026-12-15 03:17:03,692 [    INFO] [210/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day17.nwb: 2 issues
+2026-12-15 03:17:04,003 [    INFO] [211/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day12-learned.nwb: 2 issues
+2026-12-15 03:17:04,088 [    INFO] [212/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day1.nwb: 2 issues
+2026-12-15 03:17:04,209 [    INFO] [213/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day10.nwb: 2 issues
+2026-12-15 03:17:04,441 [    INFO] [214/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day21.nwb: 2 issues
+2026-12-15 03:17:04,768 [    INFO] [215/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day22.nwb: 2 issues
+2026-12-15 03:17:04,980 [    INFO] [216/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day8.nwb: 2 issues
+2026-12-15 03:17:32,133 [    INFO] [217/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day49.nwb: OK
+2026-12-15 03:17:38,044 [    INFO] [218/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day13.nwb: 2 issues
+2026-12-15 03:17:38,419 [    INFO] [219/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day14.nwb: 2 issues
+2026-12-15 03:17:38,810 [    INFO] [220/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day26.nwb: 2 issues
+2026-12-15 03:17:39,004 [    INFO] [221/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day5.nwb: 2 issues
+2026-12-15 03:17:39,042 [    INFO] [222/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day43.nwb: OK
+2026-12-15 03:17:39,287 [    INFO] [223/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day48.nwb: OK
+2026-12-15 03:17:41,851 [    INFO] [224/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day27.nwb: 2 issues
+2026-12-15 03:17:44,102 [    INFO] [225/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day15.nwb: 2 issues
+2026-12-15 03:17:44,439 [    INFO] [226/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day23-8s-bgd6s.nwb: 2 issues
+2026-12-15 03:17:44,596 [    INFO] [227/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day4.nwb: OK
+2026-12-15 03:17:47,779 [    INFO] [228/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day40.nwb: OK
+2026-12-15 03:17:49,240 [    INFO] [229/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day18.nwb: 2 issues
+2026-12-15 03:17:51,407 [    INFO] [230/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day3.nwb: 2 issues
+2026-12-15 03:17:59,867 [    INFO] [231/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day11.nwb: 2 issues
+2026-12-15 03:18:58,945 [    INFO] [232/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day42-extinction.nwb: OK
+2026-12-15 03:19:05,547 [    INFO] [233/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day20.nwb: 2 issues
+2026-12-15 03:19:05,898 [    INFO] [234/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day39-8s.nwb: OK
+2026-12-15 03:19:11,362 [    INFO] [235/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day9.nwb: 2 issues
+2026-12-15 03:19:12,956 [    INFO] [236/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-15 03:19:13,124 [    INFO] [237/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-15 03:19:17,689 [    INFO] [238/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day24.nwb: 2 issues
+2026-12-15 03:19:31,053 [    INFO] [239/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day19-8s.nwb: 2 issues
+2026-12-15 03:19:31,958 [    INFO] [240/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-15 03:19:38,160 [    INFO] [241/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day30.nwb: 2 issues
+2026-12-15 03:19:38,215 [    INFO] [242/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day7.nwb: 2 issues
+2026-12-15 03:19:38,440 [    INFO] [243/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day3.nwb: 2 issues
+2026-12-15 03:19:38,700 [    INFO] [244/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day68.nwb: 2 issues
+2026-12-15 03:19:43,308 [    INFO] [245/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day10.nwb: 2 issues
+2026-12-15 03:19:45,736 [    INFO] [246/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-15 03:20:29,650 [    INFO] [247/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day78.nwb: 2 issues
+2026-12-15 03:21:07,914 [    INFO] [248/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day69.nwb: 2 issues
+2026-12-15 03:30:02,260 [    INFO] [249/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-15 03:30:04,622 [    INFO] [250/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-15 03:30:10,981 [    INFO] [251/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day29-8s.nwb: 2 issues
+2026-12-15 03:30:11,102 [    INFO] [252/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day34.nwb: 2 issues
+2026-12-15 03:30:11,346 [    INFO] [253/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day1.nwb: 2 issues
+2026-12-15 03:30:11,357 [    INFO] [254/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day36.nwb: 2 issues
+2026-12-15 03:30:11,712 [    INFO] [255/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day17.nwb: 2 issues
+2026-12-15 03:30:11,725 [    INFO] [256/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day4.nwb: 2 issues
+2026-12-15 03:30:11,977 [    INFO] [257/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day77.nwb: 2 issues
+2026-12-15 03:30:12,019 [    INFO] [258/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day38.nwb: 2 issues
+2026-12-15 03:30:16,999 [    INFO] [259/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day35.nwb: 2 issues
+2026-12-15 03:30:17,011 [    INFO] [260/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day22-learned.nwb: 2 issues
+2026-12-15 03:30:17,937 [    INFO] [261/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day19.nwb: 2 issues
+2026-12-15 03:30:17,987 [    INFO] [262/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day40.nwb: 2 issues
+2026-12-15 03:30:18,007 [    INFO] [263/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day18.nwb: 2 issues
+2026-12-15 03:30:18,260 [    INFO] [264/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day76.nwb: 2 issues
+2026-12-15 03:30:18,429 [    INFO] [265/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day26.nwb: 2 issues
+2026-12-15 03:30:18,790 [    INFO] [266/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day70-extinction.nwb: 2 issues
+2026-12-15 03:30:22,794 [    INFO] [267/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day37.nwb: 2 issues
+2026-12-15 03:30:22,942 [    INFO] [268/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day71.nwb: 2 issues
+2026-12-15 03:30:23,877 [    INFO] [269/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day32.nwb: 2 issues
+2026-12-15 03:30:24,109 [    INFO] [270/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day75-Poisson-cue.nwb: 2 issues
+2026-12-15 03:30:24,409 [    INFO] [271/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day6.nwb: 2 issues
+2026-12-15 03:30:24,982 [    INFO] [272/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day8.nwb: 2 issues
+2026-12-15 03:30:25,290 [    INFO] [273/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day28.nwb: 2 issues
+2026-12-15 03:30:25,370 [    INFO] [274/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day31.nwb: 2 issues
+2026-12-15 03:30:28,536 [    INFO] [275/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day21.nwb: 2 issues
+2026-12-15 03:30:28,927 [    INFO] [276/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day16.nwb: 2 issues
+2026-12-15 03:30:29,829 [    INFO] [277/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day43.nwb: 2 issues
+2026-12-15 03:30:30,017 [    INFO] [278/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day42.nwb: 2 issues
+2026-12-15 03:30:30,617 [    INFO] [279/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day9.nwb: 2 issues
+2026-12-15 03:30:30,716 [    INFO] [280/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day39.nwb: 2 issues
+2026-12-15 03:30:31,135 [    INFO] [281/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day24.nwb: 2 issues
+2026-12-15 03:30:31,501 [    INFO] [282/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day25.nwb: 2 issues
+2026-12-15 03:30:34,104 [    INFO] [283/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day11.nwb: 2 issues
+2026-12-15 03:30:34,568 [    INFO] [284/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day5.nwb: 2 issues
+2026-12-15 03:30:35,684 [    INFO] [285/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day33-8s-bgd6s.nwb: 2 issues
+2026-12-15 03:30:35,867 [    INFO] [286/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day67-8s.nwb: 2 issues
+2026-12-15 03:30:36,924 [    INFO] [287/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day41.nwb: 2 issues
+2026-12-15 03:30:37,145 [    INFO] [288/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day72.nwb: 2 issues
+2026-12-15 03:30:37,223 [    INFO] [289/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day2.nwb: 2 issues
+2026-12-15 03:30:37,400 [    INFO] [290/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day20.nwb: 2 issues
+2026-12-15 03:30:39,921 [    INFO] [291/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day27.nwb: 2 issues
+2026-12-15 03:30:43,137 [    INFO] [292/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day8.nwb: 2 issues
+2026-12-15 03:30:45,347 [    INFO] [293/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day52.nwb: OK
+2026-12-15 03:30:46,418 [    INFO] [294/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-15 03:30:48,648 [    INFO] [295/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-15 03:30:48,914 [    INFO] [296/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day28-8s-bgd6s.nwb: 2 issues
+2026-12-15 03:30:49,119 [    INFO] [297/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-15 03:30:49,688 [    INFO] [298/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-15 03:30:51,553 [    INFO] [299/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-15 03:30:51,582 [    INFO] [300/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-15 03:30:55,012 [    INFO] [301/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day45.nwb: OK
+2026-12-15 03:30:57,298 [    INFO] [302/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day46-extinction.nwb: OK
+2026-12-15 03:30:57,950 [    INFO] [303/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day31.nwb: 2 issues
+2026-12-15 03:30:58,312 [    INFO] [304/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day1.nwb: 2 issues
+2026-12-15 03:30:58,842 [    INFO] [305/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day4.nwb: 2 issues
+2026-12-15 03:30:58,970 [    INFO] [306/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day44.nwb: OK
+2026-12-15 03:30:58,989 [    INFO] [307/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day6.nwb: 2 issues
+2026-12-15 03:30:59,319 [    INFO] [308/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day20.nwb: 2 issues
+2026-12-15 03:31:01,359 [    INFO] [309/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day18.nwb: 2 issues
+2026-12-15 03:31:03,910 [    INFO] [310/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day43-8s.nwb: OK
+2026-12-15 03:31:04,101 [    INFO] [311/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day19.nwb: 2 issues
+2026-12-15 03:31:04,912 [    INFO] [312/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day32.nwb: 2 issues
+2026-12-15 03:31:05,137 [    INFO] [313/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day50-Poisson-cue.nwb: OK
+2026-12-15 03:31:05,151 [    INFO] [314/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day30.nwb: 2 issues
+2026-12-15 03:31:08,042 [    INFO] [315/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day21.nwb: 2 issues
+2026-12-15 03:31:09,954 [    INFO] [316/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day27.nwb: 2 issues
+2026-12-15 03:31:10,229 [    INFO] [317/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day5.nwb: 2 issues
+2026-12-15 03:31:10,352 [    INFO] [318/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day25.nwb: 2 issues
+2026-12-15 03:31:12,036 [    INFO] [319/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day14.nwb: 2 issues
+2026-12-15 03:31:17,742 [    INFO] [320/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day7.nwb: 2 issues
+2026-12-15 03:31:23,068 [    INFO] [321/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day17-learned.nwb: 2 issues
+2026-12-15 03:31:23,544 [    INFO] [322/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day15.nwb: 2 issues
+2026-12-15 03:31:44,830 [    INFO] [323/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day53.nwb: OK
+2026-12-15 03:31:47,761 [    INFO] [324/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day22.nwb: 2 issues
+2026-12-15 03:31:50,716 [    INFO] [325/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day3.nwb: 2 issues
+2026-12-15 03:32:00,611 [    INFO] [326/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day47.nwb: OK
+2026-12-15 03:32:03,496 [    INFO] [327/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day51.nwb: OK
+2026-12-15 03:32:08,441 [    INFO] [328/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day33.nwb: OK
+2026-12-15 03:32:16,102 [    INFO] [329/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day26.nwb: 2 issues
+2026-12-15 03:32:21,884 [    INFO] [330/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day13.nwb: 2 issues
+2026-12-15 03:32:22,381 [    INFO] [331/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day24-8s.nwb: 2 issues
+2026-12-15 03:32:22,611 [    INFO] [332/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day29.nwb: 2 issues
+2026-12-15 03:32:22,790 [    INFO] [333/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day23.nwb: 2 issues
+2026-12-15 03:32:22,870 [    INFO] [334/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day2.nwb: 2 issues
+2026-12-15 03:32:23,218 [    INFO] [335/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day26.nwb: 2 issues
+2026-12-15 03:32:27,472 [    INFO] [336/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day24.nwb: 2 issues
+2026-12-15 03:32:34,656 [    INFO] [337/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day54.nwb: OK
+2026-12-15 03:32:40,839 [    INFO] [338/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day44-8s.nwb: OK
+2026-12-15 03:32:41,226 [    INFO] [339/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day17.nwb: 2 issues
+2026-12-15 03:32:41,277 [    INFO] [340/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day2.nwb: 2 issues
+2026-12-15 03:32:41,618 [    INFO] [341/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day4.nwb: 2 issues
+2026-12-15 03:32:41,728 [    INFO] [342/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day13.nwb: 2 issues
+2026-12-15 03:32:59,578 [    INFO] [343/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day6.nwb: 2 issues
+2026-12-15 03:33:12,445 [    INFO] [344/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day47-extinction.nwb: OK
+2026-12-15 03:33:18,092 [    INFO] [345/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day48.nwb: OK
+2026-12-15 03:33:18,234 [    INFO] [346/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day22.nwb: 2 issues
+2026-12-15 03:33:18,242 [    INFO] [347/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day16.nwb: 2 issues
+2026-12-15 03:33:18,270 [    INFO] [348/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day18.nwb: 2 issues
+2026-12-15 03:33:22,098 [    INFO] [349/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day12-learned.nwb: 2 issues
+2026-12-15 03:33:27,285 [    INFO] [350/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day1.nwb: 2 issues
+2026-12-15 03:33:28,165 [    INFO] [351/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day19-8s.nwb: 2 issues
+2026-12-15 03:33:28,439 [    INFO] [352/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day10.nwb: 2 issues
+2026-12-15 03:33:28,561 [    INFO] [353/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day53-Poisson-cue.nwb: OK
+2026-12-15 03:33:29,107 [    INFO] [354/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day54.nwb: OK
+2026-12-15 03:33:29,195 [    INFO] [355/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day14.nwb: 2 issues
+2026-12-15 03:33:33,486 [    INFO] [356/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day5.nwb: 2 issues
+2026-12-15 03:33:33,637 [    INFO] [357/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day15.nwb: 2 issues
+2026-12-15 03:33:34,946 [    INFO] [358/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day55.nwb: OK
+2026-12-15 03:33:35,062 [    INFO] [359/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day27.nwb: 2 issues
+2026-12-15 03:33:35,405 [    INFO] [360/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day7.nwb: 2 issues
+2026-12-15 03:33:35,520 [    INFO] [361/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day45.nwb: OK
+2026-12-15 03:33:39,215 [    INFO] [362/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day28.nwb: OK
+2026-12-15 03:33:39,453 [    INFO] [363/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day3.nwb: 2 issues
+2026-12-15 03:33:45,431 [    INFO] [364/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day29.nwb: OK
+2026-12-15 03:34:28,095 [    INFO] [365/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day21.nwb: 2 issues
+2026-12-15 03:34:33,914 [    INFO] [366/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day25.nwb: 2 issues
+2026-12-15 03:34:34,864 [    INFO] [367/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day9.nwb: 2 issues
+2026-12-15 03:34:34,975 [    INFO] [368/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day46.nwb: OK
+2026-12-15 03:34:35,002 [    INFO] [369/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day50.nwb: OK
+2026-12-15 03:34:35,064 [    INFO] [370/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day23-8s-bgd6s.nwb: 2 issues
+2026-12-15 03:34:35,141 [    INFO] [371/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day30.nwb: OK
+2026-12-15 03:34:35,229 [    INFO] [372/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day8.nwb: 2 issues
+2026-12-15 03:34:35,422 [    INFO] [373/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day20.nwb: 2 issues
+2026-12-15 03:34:39,757 [    INFO] [374/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day11.nwb: 2 issues
+2026-12-15 03:34:41,046 [    INFO] [375/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day40.nwb: 2 issues
+2026-12-15 03:34:41,571 [    INFO] [376/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day5.nwb: 2 issues
+2026-12-15 03:34:41,839 [    INFO] [377/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day23.nwb: 2 issues
+2026-12-15 03:34:41,926 [    INFO] [378/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day34.nwb: 2 issues
+2026-12-15 03:34:44,319 [    INFO] [379/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day2.nwb: 2 issues
+2026-12-15 03:34:47,485 [    INFO] [380/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day33.nwb: 2 issues
+2026-12-15 03:34:48,873 [    INFO] [381/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day43.nwb: 2 issues
+2026-12-15 03:34:48,881 [    INFO] [382/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day67.nwb: 2 issues
+2026-12-15 03:34:53,264 [    INFO] [383/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day3.nwb: 2 issues
+2026-12-15 03:35:00,278 [    INFO] [384/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day44.nwb: 2 issues
+2026-12-15 03:35:05,742 [    INFO] [385/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day6.nwb: 2 issues
+2026-12-15 03:35:05,758 [    INFO] [386/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day14.nwb: 2 issues
+2026-12-15 03:35:06,387 [    INFO] [387/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day16.nwb: 2 issues
+2026-12-15 03:35:06,569 [    INFO] [388/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day36.nwb: 2 issues
+2026-12-15 03:35:07,444 [    INFO] [389/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day71.nwb: 2 issues
+2026-12-15 03:35:09,970 [    INFO] [390/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day27.nwb: 2 issues
+2026-12-15 03:35:11,200 [    INFO] [391/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day70-Poisson-cue.nwb: 2 issues
+2026-12-15 03:35:14,814 [    INFO] [392/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day13.nwb: 2 issues
+2026-12-15 03:35:15,208 [    INFO] [393/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day45.nwb: 2 issues
+2026-12-15 03:35:15,336 [    INFO] [394/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day72.nwb: 2 issues
+2026-12-15 03:35:20,702 [    INFO] [395/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day25-learned.nwb: 2 issues
+2026-12-15 03:35:21,296 [    INFO] [396/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day24.nwb: 2 issues
+2026-12-15 03:35:33,365 [    INFO] [397/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day1.nwb: 2 issues
+2026-12-15 03:35:37,447 [    INFO] [398/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day47.nwb: 2 issues
+2026-12-15 03:35:42,156 [    INFO] [399/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day65.nwb: 2 issues
+2026-12-15 03:35:48,648 [    INFO] [400/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day21.nwb: 2 issues
+2026-12-15 03:35:54,052 [    INFO] [401/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day41.nwb: 2 issues
+2026-12-15 03:35:54,397 [    INFO] [402/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day32-8s.nwb: 2 issues
+2026-12-15 03:35:54,528 [    INFO] [403/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day28.nwb: 2 issues
+2026-12-15 03:35:54,746 [    INFO] [404/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day15.nwb: 2 issues
+2026-12-15 03:36:04,343 [    INFO] [405/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day17.nwb: 2 issues
+2026-12-15 03:36:07,275 [    INFO] [406/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day29.nwb: 2 issues
+2026-12-15 03:36:10,243 [    INFO] [407/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day20.nwb: 2 issues
+2026-12-15 03:36:10,432 [    INFO] [408/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day39.nwb: 2 issues
+2026-12-15 03:36:10,764 [    INFO] [409/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day26.nwb: 2 issues
+2026-12-15 03:36:12,696 [    INFO] [410/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day46.nwb: 2 issues
+2026-12-15 03:36:13,540 [    INFO] [411/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day18.nwb: 2 issues
+2026-12-15 03:36:13,931 [    INFO] [412/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day7.nwb: 2 issues
+2026-12-15 03:36:13,986 [    INFO] [413/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day22.nwb: 2 issues
+2026-12-15 03:36:15,537 [    INFO] [414/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day64-8s.nwb: 2 issues
+2026-12-15 03:36:16,881 [    INFO] [415/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day37.nwb: 2 issues
+2026-12-15 03:36:17,748 [    INFO] [416/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day4.nwb: 2 issues
+2026-12-15 03:36:19,798 [    INFO] [417/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day66-extinction.nwb: 2 issues
+2026-12-15 03:36:38,544 [    INFO] [418/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day8.nwb: 2 issues
+2026-12-15 03:37:01,167 [    INFO] [419/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day31.nwb: 2 issues
+2026-12-15 03:37:05,914 [    INFO] [420/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day5-30.nwb: OK
+2026-12-15 03:37:05,934 [    INFO] [421/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day1-6.nwb: OK
+2026-12-15 03:37:06,111 [    INFO] [422/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day3-12.nwb: OK
+2026-12-15 03:37:06,795 [    INFO] [423/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day4-12.nwb: OK
+2026-12-15 03:37:07,478 [    INFO] [424/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day6-30.nwb: OK
+2026-12-15 03:37:07,829 [    INFO] [425/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day35.nwb: 2 issues
+2026-12-15 03:37:07,912 [    INFO] [426/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day42.nwb: 2 issues
+2026-12-15 03:37:07,944 [    INFO] [427/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day19.nwb: 2 issues
+2026-12-15 03:37:09,284 [    INFO] [428/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day2-6.nwb: OK
+2026-12-15 03:37:10,990 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1058
+By severity:
+  WARNING: 630
+  INFO: 428
+By validator:
+  nwbinspector: 630
+  dandi: 428
+By standard:
+  N/A: 630
+  DANDI-LAYOUT: 428
+2026-12-15 03:37:10,993 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.23.25Z-4361.log
+2026-12-15 03:37:11,698 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-03.37.11Z-101543.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
