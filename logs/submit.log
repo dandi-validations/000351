@@ -1,0 +1,966 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-22T14:30:51+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-22T14:30:51+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 000351 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000351 --output ./derivatives bash './code/run.sh' '.' '000351' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000351/draft/dandiset.yaml?versionId=znwPV1Mwh.IWNoeYUe3QJPgoCcHlUaAX'"...
+2026-12-22T14:30:51+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000351 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day2-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day1-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day3-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day4-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day5-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day6-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day2-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day4-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day1-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day3-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day5-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day6-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day2-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day3-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day4-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day1-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day5-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day6-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day1-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day2-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day3-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day4-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day5-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day1-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day6-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day2-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day3-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day4-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day6-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day5-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day1-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day2-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day3-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day4-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day5-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day6-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day7-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day2-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day2-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day7-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day7-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day10-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day7-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day8-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day9-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day2-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day2-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day7-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day8-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day12-learned.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day19-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day23-8s-bgd6s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day39-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day42-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day46-Poisson-cue.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day49.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day17-learned.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day24-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day28-8s-bgd6s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day43-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day46-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day50-Poisson-cue.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day51.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day52.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day53.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day22-learned.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day29-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day33-8s-bgd6s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day37.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day39.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day67-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day68.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day69.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day70-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day71.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day72.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day75-Poisson-cue.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day76.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day77.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day78.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day17-learned.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day24-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day28-8s-bgd6s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day37.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day59-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day60.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day63.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day61-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day62.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day67-Poisson-cue.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day68.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day25-learned.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day32-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day37.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day39.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day64-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day65.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day66-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day67.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day70-Poisson-cue.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day71.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day72.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day12-learned.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day19-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day23-8s-bgd6s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day44-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day47-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day50.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day53-Poisson-cue.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day55.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day14-learned.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day20-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day24-8s-bgd6s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day40-8s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day43-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day47-Poisson-cue.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day49.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day50.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day2-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day2-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day2-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day7-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day2-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day2-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day6-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day1-RandomRewards.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day2-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day4-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day5-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day3-Pavlovian.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000351/sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day6-Pavlovian.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 428)
+Registered 428 of 428 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000351 (--missing-file-content=stream, -J 8) ===
+2026-12-22 14:30:59,013 [    INFO] Validating 428 files
+2026-12-22 14:31:09,831 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:31:10,611 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:31:10,873 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:31:10,876 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:31:11,376 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:31:11,388 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:31:11,412 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:31:11,466 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:31:11,844 [    INFO] [1/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day55.nwb: OK
+2026-12-22 14:31:12,552 [    INFO] [2/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day6.nwb: 2 issues
+2026-12-22 14:31:12,611 [    INFO] [3/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day4.nwb: 2 issues
+2026-12-22 14:31:13,082 [    INFO] [4/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day15.nwb: 2 issues
+2026-12-22 14:31:13,403 [    INFO] [5/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day2.nwb: 2 issues
+2026-12-22 14:31:13,636 [    INFO] [6/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day12-learned.nwb: 2 issues
+2026-12-22 14:31:13,638 [    INFO] [7/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day11.nwb: 2 issues
+2026-12-22 14:31:13,699 [    INFO] [8/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day19-8s.nwb: 2 issues
+2026-12-22 14:31:16,890 [    INFO] [9/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day3.nwb: 2 issues
+2026-12-22 14:31:17,484 [    INFO] [10/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day28.nwb: OK
+2026-12-22 14:31:17,962 [    INFO] [11/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day7.nwb: 2 issues
+2026-12-22 14:31:18,557 [    INFO] [12/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day45.nwb: OK
+2026-12-22 14:31:18,616 [    INFO] [13/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day44-8s.nwb: OK
+2026-12-22 14:31:18,842 [    INFO] [14/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day29.nwb: OK
+2026-12-22 14:31:19,259 [    INFO] [15/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day26.nwb: 2 issues
+2026-12-22 14:31:19,428 [    INFO] [16/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day25.nwb: 2 issues
+2026-12-22 14:31:22,612 [    INFO] [17/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day10.nwb: 2 issues
+2026-12-22 14:31:23,046 [    INFO] [18/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day17.nwb: 2 issues
+2026-12-22 14:31:23,378 [    INFO] [19/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day14.nwb: 2 issues
+2026-12-22 14:31:24,010 [    INFO] [20/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day50.nwb: OK
+2026-12-22 14:31:24,369 [    INFO] [21/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day8.nwb: 2 issues
+2026-12-22 14:31:24,616 [    INFO] [22/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day18.nwb: 2 issues
+2026-12-22 14:31:24,764 [    INFO] [23/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day53-Poisson-cue.nwb: OK
+2026-12-22 14:31:25,041 [    INFO] [24/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day9.nwb: 2 issues
+2026-12-22 14:31:27,532 [    INFO] [25/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day23-8s-bgd6s.nwb: 2 issues
+2026-12-22 14:31:28,067 [    INFO] [26/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day1.nwb: 2 issues
+2026-12-22 14:31:28,565 [    INFO] [27/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day13.nwb: 2 issues
+2026-12-22 14:31:29,619 [    INFO] [28/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day21.nwb: 2 issues
+2026-12-22 14:31:29,973 [    INFO] [29/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day5.nwb: 2 issues
+2026-12-22 14:31:30,137 [    INFO] [30/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day48.nwb: OK
+2026-12-22 14:31:30,279 [    INFO] [31/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day27.nwb: 2 issues
+2026-12-22 14:31:30,405 [    INFO] [32/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day47-extinction.nwb: OK
+2026-12-22 14:31:32,365 [    INFO] [33/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day54.nwb: OK
+2026-12-22 14:31:33,065 [    INFO] [34/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day46.nwb: OK
+2026-12-22 14:31:33,512 [    INFO] [35/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day20.nwb: 2 issues
+2026-12-22 14:31:34,633 [    INFO] [36/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day16.nwb: 2 issues
+2026-12-22 14:31:35,700 [    INFO] [37/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day30.nwb: OK
+2026-12-22 14:31:35,833 [    INFO] [38/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day22.nwb: 2 issues
+2026-12-22 14:31:36,034 [    INFO] [39/428] sub-HJ-FP-M6/sub-HJ-FP-M6_ses-Day24.nwb: 2 issues
+2026-12-22 14:31:40,285 [    INFO] [40/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-22 14:31:41,125 [    INFO] [41/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day3.nwb: 2 issues
+2026-12-22 14:31:41,681 [    INFO] [42/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day2.nwb: 2 issues
+2026-12-22 14:31:44,030 [    INFO] [43/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-22 14:31:44,536 [    INFO] [44/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day6-Pavlovian.nwb: 2 issues
+2026-12-22 14:31:45,120 [    INFO] [45/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day9.nwb: 2 issues
+2026-12-22 14:31:45,153 [    INFO] [46/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-22 14:31:45,424 [    INFO] [47/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-22 14:31:48,959 [    INFO] [48/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day8.nwb: 2 issues
+2026-12-22 14:31:49,063 [    INFO] [49/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day5.nwb: 2 issues
+2026-12-22 14:31:49,414 [    INFO] [50/428] sub-HJ-FP-WT-stGtACR-M2/sub-HJ-FP-WT-stGtACR-M2_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-22 14:31:50,317 [    INFO] [51/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day1.nwb: 2 issues
+2026-12-22 14:31:50,591 [    INFO] [52/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day6.nwb: 2 issues
+2026-12-22 14:31:50,786 [    INFO] [53/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day13.nwb: 2 issues
+2026-12-22 14:31:54,812 [    INFO] [54/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day11.nwb: 2 issues
+2026-12-22 14:31:54,940 [    INFO] [55/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day7.nwb: 2 issues
+2026-12-22 14:31:55,071 [    INFO] [56/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day10.nwb: 2 issues
+2026-12-22 14:31:55,470 [    INFO] [57/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day12.nwb: 2 issues
+2026-12-22 14:31:55,747 [    INFO] [58/428] sub-HJ-FP-datHT-stGtACR-M7/sub-HJ-FP-datHT-stGtACR-M7_ses-Day4.nwb: 2 issues
+2026-12-22 14:31:55,910 [    INFO] [59/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day1-RandomRewards.nwb: 2 issues
+2026-12-22 14:31:56,075 [    INFO] [60/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day7-Pavlovian.nwb: 2 issues
+2026-12-22 14:31:56,116 [    INFO] [61/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day4-Pavlovian.nwb: 2 issues
+2026-12-22 14:32:00,036 [    INFO] [62/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day3-Pavlovian.nwb: 2 issues
+2026-12-22 14:32:00,101 [    INFO] [63/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day5-Pavlovian.nwb: 2 issues
+2026-12-22 14:32:00,435 [    INFO] [64/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day2-Pavlovian.nwb: 2 issues
+2026-12-22 14:32:00,499 [    INFO] [65/428] sub-HJ-FP-WT-stGtACR-F3/sub-HJ-FP-WT-stGtACR-F3_ses-Day6-Pavlovian.nwb: 2 issues
+2026-12-22 14:32:04,141 [    INFO] [66/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-22 14:32:05,547 [    INFO] [67/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day49.nwb: OK
+2026-12-22 14:32:06,139 [    INFO] [68/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day16.nwb: 2 issues
+2026-12-22 14:32:07,585 [    INFO] [69/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:08,453 [    INFO] [70/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:08,819 [    INFO] [71/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day41.nwb: OK
+2026-12-22 14:32:10,187 [    INFO] [72/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:11,736 [    INFO] [73/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:12,085 [    INFO] [74/428] sub-HJ-FP-WT-stGtACR-F2/sub-HJ-FP-WT-stGtACR-F2_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:12,406 [    INFO] [75/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day14.nwb: 2 issues
+2026-12-22 14:32:12,798 [    INFO] [76/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day4.nwb: OK
+2026-12-22 14:32:15,772 [    INFO] [77/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day26.nwb: 2 issues
+2026-12-22 14:32:16,204 [    INFO] [78/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day7.nwb: 2 issues
+2026-12-22 14:32:17,677 [    INFO] [79/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day23-8s-bgd6s.nwb: 2 issues
+2026-12-22 14:32:18,104 [    INFO] [80/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day24.nwb: 2 issues
+2026-12-22 14:32:18,212 [    INFO] [81/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day27.nwb: 2 issues
+2026-12-22 14:32:18,230 [    INFO] [82/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day5.nwb: 2 issues
+2026-12-22 14:32:18,449 [    INFO] [83/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day2.nwb: 2 issues
+2026-12-22 14:32:18,596 [    INFO] [84/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day11.nwb: 2 issues
+2026-12-22 14:32:21,496 [    INFO] [85/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day46-Poisson-cue.nwb: OK
+2026-12-22 14:32:21,783 [    INFO] [86/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day9.nwb: 2 issues
+2026-12-22 14:32:23,171 [    INFO] [87/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day19-8s.nwb: 2 issues
+2026-12-22 14:32:23,428 [    INFO] [88/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day18.nwb: 2 issues
+2026-12-22 14:32:23,957 [    INFO] [89/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day48.nwb: OK
+2026-12-22 14:32:24,068 [    INFO] [90/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day1.nwb: 2 issues
+2026-12-22 14:32:24,157 [    INFO] [91/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day21.nwb: 2 issues
+2026-12-22 14:32:24,260 [    INFO] [92/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day8.nwb: 2 issues
+2026-12-22 14:32:26,574 [    INFO] [93/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day12-learned.nwb: 2 issues
+2026-12-22 14:32:26,900 [    INFO] [94/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day42-extinction.nwb: OK
+2026-12-22 14:32:28,121 [    INFO] [95/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day10.nwb: 2 issues
+2026-12-22 14:32:28,909 [    INFO] [96/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day39-8s.nwb: OK
+2026-12-22 14:32:29,704 [    INFO] [97/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day3.nwb: 2 issues
+2026-12-22 14:32:29,929 [    INFO] [98/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day20.nwb: 2 issues
+2026-12-22 14:32:29,975 [    INFO] [99/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day15.nwb: 2 issues
+2026-12-22 14:32:30,364 [    INFO] [100/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day40.nwb: OK
+2026-12-22 14:32:31,738 [    INFO] [101/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day47.nwb: OK
+2026-12-22 14:32:32,607 [    INFO] [102/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day13.nwb: 2 issues
+2026-12-22 14:32:33,110 [    INFO] [103/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day22.nwb: 2 issues
+2026-12-22 14:32:33,665 [    INFO] [104/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day17.nwb: 2 issues
+2026-12-22 14:32:34,540 [    INFO] [105/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day25.nwb: 2 issues
+2026-12-22 14:32:34,725 [    INFO] [106/428] sub-HJ-FP-F1/sub-HJ-FP-F1_ses-Day43.nwb: OK
+2026-12-22 14:32:37,565 [    INFO] [107/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-22 14:32:38,455 [    INFO] [108/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day5-12.nwb: OK
+2026-12-22 14:32:38,538 [    INFO] [109/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day2-6.nwb: OK
+2026-12-22 14:32:40,789 [    INFO] [110/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day3-30.nwb: OK
+2026-12-22 14:32:42,402 [    INFO] [111/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:43,243 [    INFO] [112/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:45,684 [    INFO] [113/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:46,068 [    INFO] [114/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day6-12.nwb: OK
+2026-12-22 14:32:46,135 [    INFO] [115/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day4-30.nwb: OK
+2026-12-22 14:32:46,480 [    INFO] [116/428] sub-DB-longITI-C1-M4/sub-DB-longITI-C1-M4_ses-Day1-6.nwb: OK
+2026-12-22 14:32:46,796 [    INFO] [117/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day7-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:47,388 [    INFO] [118/428] sub-HJ-FP-datHT-stGtACR-M2/sub-HJ-FP-datHT-stGtACR-M2_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:56,161 [    INFO] [119/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-22 14:32:56,658 [    INFO] [120/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-22 14:32:58,665 [    INFO] [121/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:58,826 [    INFO] [122/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:59,289 [    INFO] [123/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-22 14:32:59,948 [    INFO] [124/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:00,522 [    INFO] [125/428] sub-HJ-FP-WT-stGtACR-F1/sub-HJ-FP-WT-stGtACR-F1_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:08,176 [    INFO] [126/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:08,778 [    INFO] [127/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:09,620 [    INFO] [128/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:10,477 [    INFO] [129/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:10,950 [    INFO] [130/428] sub-HJ-FP-WT-stGtACR-M1/sub-HJ-FP-WT-stGtACR-M1_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:12,260 [    INFO] [131/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:13,452 [    INFO] [132/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:14,232 [    INFO] [133/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:14,707 [    INFO] [134/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day1-RandomRewards.nwb: 2 issues
+2026-12-22 14:33:17,560 [    INFO] [135/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:17,976 [    INFO] [136/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day1-30.nwb: OK
+2026-12-22 14:33:18,310 [    INFO] [137/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day2-30.nwb: OK
+2026-12-22 14:33:18,356 [    INFO] [138/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day5-12.nwb: OK
+2026-12-22 14:33:22,032 [    INFO] [139/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day7-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:22,933 [    INFO] [140/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day9-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:23,438 [    INFO] [141/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day8-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:24,603 [    INFO] [142/428] sub-HJ-FP-datHT-stGtACR-M5/sub-HJ-FP-datHT-stGtACR-M5_ses-Day10-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:26,683 [    INFO] [143/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day4-6.nwb: OK
+2026-12-22 14:33:26,852 [    INFO] [144/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day6-12.nwb: OK
+2026-12-22 14:33:27,231 [    INFO] [145/428] sub-DB-longITI-C1-M2/sub-DB-longITI-C1-M2_ses-Day3-6.nwb: OK
+2026-12-22 14:33:32,389 [    INFO] [146/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-22 14:33:32,700 [    INFO] [147/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day4.nwb: 2 issues
+2026-12-22 14:33:33,216 [    INFO] [148/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day1.nwb: 1 issue
+2026-12-22 14:33:35,544 [    INFO] [149/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:37,035 [    INFO] [150/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day7.nwb: 2 issues
+2026-12-22 14:33:37,172 [    INFO] [151/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:38,280 [    INFO] [152/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:38,332 [    INFO] [153/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:39,393 [    INFO] [154/428] sub-HJ-FP-datHT-stGtACR-M8/sub-HJ-FP-datHT-stGtACR-M8_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-22 14:33:40,478 [    INFO] [155/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day8.nwb: 2 issues
+2026-12-22 14:33:40,948 [    INFO] [156/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day2.nwb: 2 issues
+2026-12-22 14:33:43,451 [    INFO] [157/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day4-12.nwb: OK
+2026-12-22 14:33:43,898 [    INFO] [158/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day1-30.nwb: OK
+2026-12-22 14:33:44,063 [    INFO] [159/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day3-12.nwb: OK
+2026-12-22 14:33:44,216 [    INFO] [160/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day2-30.nwb: OK
+2026-12-22 14:33:44,420 [    INFO] [161/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day6-6.nwb: OK
+2026-12-22 14:33:44,429 [    INFO] [162/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day5.nwb: 2 issues
+2026-12-22 14:33:44,480 [    INFO] [163/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day6.nwb: 2 issues
+2026-12-22 14:33:44,613 [    INFO] [164/428] sub-HJ-FP-datHT-stGtACR-M6/sub-HJ-FP-datHT-stGtACR-M6_ses-Day3.nwb: 2 issues
+2026-12-22 14:33:46,573 [    INFO] [165/428] sub-DB-longITI-C1-F1/sub-DB-longITI-C1-F1_ses-Day5-6.nwb: OK
+2026-12-22 14:33:49,740 [    INFO] [166/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day26.nwb: 2 issues
+2026-12-22 14:33:50,047 [    INFO] [167/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day24.nwb: 2 issues
+2026-12-22 14:33:50,201 [    INFO] [168/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day4.nwb: 2 issues
+2026-12-22 14:33:50,412 [    INFO] [169/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day19.nwb: 2 issues
+2026-12-22 14:33:50,790 [    INFO] [170/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day17.nwb: 2 issues
+2026-12-22 14:33:50,831 [    INFO] [171/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day28.nwb: 2 issues
+2026-12-22 14:33:51,049 [    INFO] [172/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day67.nwb: 2 issues
+2026-12-22 14:33:51,997 [    INFO] [173/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day34.nwb: 2 issues
+2026-12-22 14:33:54,862 [    INFO] [174/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day41.nwb: 2 issues
+2026-12-22 14:33:55,196 [    INFO] [175/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day18.nwb: 2 issues
+2026-12-22 14:33:55,800 [    INFO] [176/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day1.nwb: 2 issues
+2026-12-22 14:33:56,233 [    INFO] [177/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day65.nwb: 2 issues
+2026-12-22 14:33:56,365 [    INFO] [178/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day15.nwb: 2 issues
+2026-12-22 14:33:56,394 [    INFO] [179/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day47.nwb: 2 issues
+2026-12-22 14:33:56,494 [    INFO] [180/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day33.nwb: 2 issues
+2026-12-22 14:33:57,185 [    INFO] [181/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day32-8s.nwb: 2 issues
+2026-12-22 14:34:00,318 [    INFO] [182/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day21.nwb: 2 issues
+2026-12-22 14:34:00,382 [    INFO] [183/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day14.nwb: 2 issues
+2026-12-22 14:34:01,684 [    INFO] [184/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day66-extinction.nwb: 2 issues
+2026-12-22 14:34:02,415 [    INFO] [185/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day37.nwb: 2 issues
+2026-12-22 14:34:02,536 [    INFO] [186/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day3.nwb: 2 issues
+2026-12-22 14:34:02,603 [    INFO] [187/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day35.nwb: 2 issues
+2026-12-22 14:34:02,773 [    INFO] [188/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day70-Poisson-cue.nwb: 2 issues
+2026-12-22 14:34:02,775 [    INFO] [189/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day71.nwb: 2 issues
+2026-12-22 14:34:05,732 [    INFO] [190/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day42.nwb: 2 issues
+2026-12-22 14:34:05,896 [    INFO] [191/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day13.nwb: 2 issues
+2026-12-22 14:34:06,562 [    INFO] [192/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day22.nwb: 2 issues
+2026-12-22 14:34:06,979 [    INFO] [193/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day6.nwb: 2 issues
+2026-12-22 14:34:07,296 [    INFO] [194/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day5.nwb: 2 issues
+2026-12-22 14:34:08,183 [    INFO] [195/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day7.nwb: 2 issues
+2026-12-22 14:34:08,599 [    INFO] [196/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day45.nwb: 2 issues
+2026-12-22 14:34:08,625 [    INFO] [197/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day8.nwb: 2 issues
+2026-12-22 14:34:10,750 [    INFO] [198/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day31.nwb: 2 issues
+2026-12-22 14:34:11,034 [    INFO] [199/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day2.nwb: 2 issues
+2026-12-22 14:34:11,880 [    INFO] [200/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day64-8s.nwb: 2 issues
+2026-12-22 14:34:12,126 [    INFO] [201/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day16.nwb: 2 issues
+2026-12-22 14:34:12,824 [    INFO] [202/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day36.nwb: 2 issues
+2026-12-22 14:34:13,353 [    INFO] [203/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day44.nwb: 2 issues
+2026-12-22 14:34:14,021 [    INFO] [204/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day23.nwb: 2 issues
+2026-12-22 14:34:14,153 [    INFO] [205/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day72.nwb: 2 issues
+2026-12-22 14:34:15,980 [    INFO] [206/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day40.nwb: 2 issues
+2026-12-22 14:34:16,398 [    INFO] [207/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day46.nwb: 2 issues
+2026-12-22 14:34:16,898 [    INFO] [208/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day43.nwb: 2 issues
+2026-12-22 14:34:17,583 [    INFO] [209/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day29.nwb: 2 issues
+2026-12-22 14:34:17,817 [    INFO] [210/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day20.nwb: 2 issues
+2026-12-22 14:34:18,561 [    INFO] [211/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day39.nwb: 2 issues
+2026-12-22 14:34:18,953 [    INFO] [212/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day27.nwb: 2 issues
+2026-12-22 14:34:19,493 [    INFO] [213/428] sub-HJ-FP-M4/sub-HJ-FP-M4_ses-Day25-learned.nwb: 2 issues
+2026-12-22 14:34:20,713 [    INFO] [214/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day1.nwb: 2 issues
+2026-12-22 14:34:21,360 [    INFO] [215/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day7.nwb: 2 issues
+2026-12-22 14:34:21,421 [    INFO] [216/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day3.nwb: 2 issues
+2026-12-22 14:34:22,559 [    INFO] [217/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day5.nwb: 2 issues
+2026-12-22 14:34:22,641 [    INFO] [218/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day8.nwb: 2 issues
+2026-12-22 14:34:23,487 [    INFO] [219/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day4.nwb: 2 issues
+2026-12-22 14:34:23,490 [    INFO] [220/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day5-30.nwb: OK
+2026-12-22 14:34:24,393 [    INFO] [221/428] sub-HJ-FP-M8/sub-HJ-FP-M8_ses-Day6.nwb: 2 issues
+2026-12-22 14:34:24,704 [    INFO] [222/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day6-30.nwb: OK
+2026-12-22 14:34:25,272 [    INFO] [223/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day3-12.nwb: OK
+2026-12-22 14:34:25,414 [    INFO] [224/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day2-6.nwb: OK
+2026-12-22 14:34:27,238 [    INFO] [225/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day4-12.nwb: OK
+2026-12-22 14:34:27,382 [    INFO] [226/428] sub-DB-longITI-C1-F2/sub-DB-longITI-C1-F2_ses-Day1-6.nwb: OK
+2026-12-22 14:34:28,999 [    INFO] [227/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day22.nwb: 2 issues
+2026-12-22 14:34:29,295 [    INFO] [228/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day4.nwb: 2 issues
+2026-12-22 14:34:30,238 [    INFO] [229/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day31.nwb: 2 issues
+2026-12-22 14:34:30,292 [    INFO] [230/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day46-extinction.nwb: OK
+2026-12-22 14:34:30,915 [    INFO] [231/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day7.nwb: 2 issues
+2026-12-22 14:34:31,243 [    INFO] [232/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day54.nwb: OK
+2026-12-22 14:34:32,740 [    INFO] [233/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day3.nwb: 2 issues
+2026-12-22 14:34:32,868 [    INFO] [234/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day19.nwb: 2 issues
+2026-12-22 14:34:34,518 [    INFO] [235/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day14.nwb: 2 issues
+2026-12-22 14:34:34,575 [    INFO] [236/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day47.nwb: OK
+2026-12-22 14:34:35,407 [    INFO] [237/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day24-8s.nwb: 2 issues
+2026-12-22 14:34:36,409 [    INFO] [238/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day45.nwb: OK
+2026-12-22 14:34:36,453 [    INFO] [239/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day15.nwb: 2 issues
+2026-12-22 14:34:36,502 [    INFO] [240/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day5.nwb: 2 issues
+2026-12-22 14:34:38,138 [    INFO] [241/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day43-8s.nwb: OK
+2026-12-22 14:34:38,235 [    INFO] [242/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day2.nwb: 2 issues
+2026-12-22 14:34:39,861 [    INFO] [243/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day29.nwb: 2 issues
+2026-12-22 14:34:39,874 [    INFO] [244/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day53.nwb: OK
+2026-12-22 14:34:40,597 [    INFO] [245/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day27.nwb: 2 issues
+2026-12-22 14:34:41,361 [    INFO] [246/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day13.nwb: 2 issues
+2026-12-22 14:34:41,971 [    INFO] [247/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day50-Poisson-cue.nwb: OK
+2026-12-22 14:34:42,127 [    INFO] [248/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day44.nwb: OK
+2026-12-22 14:34:43,354 [    INFO] [249/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day8.nwb: 2 issues
+2026-12-22 14:34:43,393 [    INFO] [250/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day25.nwb: 2 issues
+2026-12-22 14:34:45,416 [    INFO] [251/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day18.nwb: 2 issues
+2026-12-22 14:34:45,506 [    INFO] [252/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day26.nwb: 2 issues
+2026-12-22 14:34:45,615 [    INFO] [253/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day52.nwb: OK
+2026-12-22 14:34:46,031 [    INFO] [254/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day23.nwb: 2 issues
+2026-12-22 14:34:47,298 [    INFO] [255/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day30.nwb: 2 issues
+2026-12-22 14:34:47,373 [    INFO] [256/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day21.nwb: 2 issues
+2026-12-22 14:34:49,231 [    INFO] [257/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day33.nwb: OK
+2026-12-22 14:34:49,397 [    INFO] [258/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day20.nwb: 2 issues
+2026-12-22 14:34:50,555 [    INFO] [259/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day6.nwb: 2 issues
+2026-12-22 14:34:51,234 [    INFO] [260/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day32.nwb: 2 issues
+2026-12-22 14:34:51,255 [    INFO] [261/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day51.nwb: OK
+2026-12-22 14:34:51,341 [    INFO] [262/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day1.nwb: 2 issues
+2026-12-22 14:34:52,467 [    INFO] [263/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day28-8s-bgd6s.nwb: 2 issues
+2026-12-22 14:34:52,832 [    INFO] [264/428] sub-HJ-FP-F2/sub-HJ-FP-F2_ses-Day17-learned.nwb: 2 issues
+2026-12-22 14:34:54,452 [    INFO] [265/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day6-Pavlovian.nwb: 2 issues
+2026-12-22 14:34:55,015 [    INFO] [266/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day4-Pavlovian.nwb: 2 issues
+2026-12-22 14:34:56,185 [    INFO] [267/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day7-Pavlovian.nwb: 2 issues
+2026-12-22 14:34:56,390 [    INFO] [268/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day1-RandomRewards.nwb: 2 issues
+2026-12-22 14:34:56,454 [    INFO] [269/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day2-Pavlovian.nwb: 2 issues
+2026-12-22 14:34:56,799 [    INFO] [270/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day5-Pavlovian.nwb: 2 issues
+2026-12-22 14:34:57,299 [    INFO] [271/428] sub-HJ-FP-datHT-stGtACR-M4/sub-HJ-FP-datHT-stGtACR-M4_ses-Day3-Pavlovian.nwb: 2 issues
+2026-12-22 14:35:01,917 [    INFO] [272/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day1-RandomRewards.nwb: 2 issues
+2026-12-22 14:35:04,529 [    INFO] [273/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:06,627 [    INFO] [274/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:07,924 [    INFO] [275/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day7-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:09,546 [    INFO] [276/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:10,634 [    INFO] [277/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:11,176 [    INFO] [278/428] sub-HJ-FP-datHT-stGtACR-M3/sub-HJ-FP-datHT-stGtACR-M3_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:13,364 [    INFO] [279/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:14,375 [    INFO] [280/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:17,849 [    INFO] [281/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:18,241 [    INFO] [282/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-22 14:35:20,542 [    INFO] [283/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:22,143 [    INFO] [284/428] sub-HJ-FP-WT-stGtACR-M3/sub-HJ-FP-WT-stGtACR-M3_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:22,830 [    INFO] [285/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day7-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:23,116 [    INFO] [286/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day3-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:25,215 [    INFO] [287/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day8-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:26,354 [    INFO] [288/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day2-12.nwb: OK
+2026-12-22 14:35:26,559 [    INFO] [289/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day5-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:26,840 [    INFO] [290/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day1-RandomRewards.nwb: 1 issue
+2026-12-22 14:35:26,857 [    INFO] [291/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day1-12.nwb: OK
+2026-12-22 14:35:28,537 [    INFO] [292/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day6-6.nwb: OK
+2026-12-22 14:35:29,490 [    INFO] [293/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day3-30.nwb: OK
+2026-12-22 14:35:29,901 [    INFO] [294/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day5-6.nwb: OK
+2026-12-22 14:35:32,543 [    INFO] [295/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day2-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:32,812 [    INFO] [296/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day4-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:36,382 [    INFO] [297/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day2-12.nwb: OK
+2026-12-22 14:35:36,422 [    INFO] [298/428] sub-DB-longITI-C1-M3/sub-DB-longITI-C1-M3_ses-Day4-30.nwb: OK
+2026-12-22 14:35:36,494 [    INFO] [299/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day5-30.nwb: OK
+2026-12-22 14:35:37,152 [    INFO] [300/428] sub-HJ-FP-datWT-stGtACR-F1/sub-HJ-FP-datWT-stGtACR-F1_ses-Day6-Pavlovian.nwb: 1 issue
+2026-12-22 14:35:41,065 [    INFO] [301/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day1-12.nwb: OK
+2026-12-22 14:35:41,499 [    INFO] [302/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day4-6.nwb: OK
+2026-12-22 14:35:41,515 [    INFO] [303/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day3-6.nwb: OK
+2026-12-22 14:35:41,740 [    INFO] [304/428] sub-DB-longITI-C1-M1/sub-DB-longITI-C1-M1_ses-Day6-30.nwb: OK
+2026-12-22 14:35:42,818 [    INFO] [305/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day28-8s-bgd6s.nwb: 2 issues
+2026-12-22 14:35:43,115 [    INFO] [306/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day12.nwb: 2 issues
+2026-12-22 14:35:43,337 [    INFO] [307/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day7.nwb: 2 issues
+2026-12-22 14:35:43,796 [    INFO] [308/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day35.nwb: 2 issues
+2026-12-22 14:35:46,586 [    INFO] [309/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day34.nwb: 2 issues
+2026-12-22 14:35:47,009 [    INFO] [310/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day4.nwb: 2 issues
+2026-12-22 14:35:47,039 [    INFO] [311/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day24-8s.nwb: 2 issues
+2026-12-22 14:35:47,041 [    INFO] [312/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day15.nwb: 2 issues
+2026-12-22 14:35:47,489 [    INFO] [313/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day3.nwb: 2 issues
+2026-12-22 14:35:48,107 [    INFO] [314/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day62.nwb: 2 issues
+2026-12-22 14:35:48,891 [    INFO] [315/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day63.nwb: 2 issues
+2026-12-22 14:35:49,142 [    INFO] [316/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day6.nwb: 2 issues
+2026-12-22 14:35:52,414 [    INFO] [317/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day19.nwb: 2 issues
+2026-12-22 14:35:52,768 [    INFO] [318/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day14.nwb: 2 issues
+2026-12-22 14:35:52,810 [    INFO] [319/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day25.nwb: 2 issues
+2026-12-22 14:35:53,139 [    INFO] [320/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day67-Poisson-cue.nwb: 2 issues
+2026-12-22 14:35:53,285 [    INFO] [321/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day17-learned.nwb: 2 issues
+2026-12-22 14:35:53,368 [    INFO] [322/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day26.nwb: 2 issues
+2026-12-22 14:35:53,660 [    INFO] [323/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day36.nwb: 2 issues
+2026-12-22 14:35:54,329 [    INFO] [324/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day13.nwb: 2 issues
+2026-12-22 14:35:57,607 [    INFO] [325/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day37.nwb: 2 issues
+2026-12-22 14:35:57,685 [    INFO] [326/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day30.nwb: 2 issues
+2026-12-22 14:35:58,145 [    INFO] [327/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day68.nwb: 2 issues
+2026-12-22 14:35:58,438 [    INFO] [328/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day33.nwb: 2 issues
+2026-12-22 14:35:58,665 [    INFO] [329/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day18.nwb: 2 issues
+2026-12-22 14:35:58,774 [    INFO] [330/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day20.nwb: 2 issues
+2026-12-22 14:35:58,892 [    INFO] [331/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day2.nwb: 2 issues
+2026-12-22 14:35:59,545 [    INFO] [332/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day5.nwb: 2 issues
+2026-12-22 14:36:02,736 [    INFO] [333/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day38.nwb: 2 issues
+2026-12-22 14:36:02,911 [    INFO] [334/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day29.nwb: 2 issues
+2026-12-22 14:36:03,471 [    INFO] [335/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day1.nwb: 2 issues
+2026-12-22 14:36:04,204 [    INFO] [336/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day21.nwb: 2 issues
+2026-12-22 14:36:04,307 [    INFO] [337/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day61-extinction.nwb: 2 issues
+2026-12-22 14:36:04,358 [    INFO] [338/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day60.nwb: 2 issues
+2026-12-22 14:36:04,578 [    INFO] [339/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day59-8s.nwb: 2 issues
+2026-12-22 14:36:04,825 [    INFO] [340/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day32.nwb: 2 issues
+2026-12-22 14:36:08,494 [    INFO] [341/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day27.nwb: 2 issues
+2026-12-22 14:36:08,592 [    INFO] [342/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day22.nwb: 2 issues
+2026-12-22 14:36:08,742 [    INFO] [343/428] sub-HJ-FP-M3/sub-HJ-FP-M3_ses-Day23.nwb: 2 issues
+2026-12-22 14:36:09,005 [    INFO] [344/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day3.nwb: 2 issues
+2026-12-22 14:36:09,940 [    INFO] [345/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day6.nwb: 2 issues
+2026-12-22 14:36:10,012 [    INFO] [346/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day30.nwb: 2 issues
+2026-12-22 14:36:10,077 [    INFO] [347/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day76.nwb: 2 issues
+2026-12-22 14:36:10,238 [    INFO] [348/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day78.nwb: 2 issues
+2026-12-22 14:36:13,560 [    INFO] [349/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day5.nwb: 2 issues
+2026-12-22 14:36:13,861 [    INFO] [350/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day1.nwb: 2 issues
+2026-12-22 14:36:14,195 [    INFO] [351/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day33-8s-bgd6s.nwb: 2 issues
+2026-12-22 14:36:14,280 [    INFO] [352/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day71.nwb: 2 issues
+2026-12-22 14:36:14,790 [    INFO] [353/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day40.nwb: 2 issues
+2026-12-22 14:36:14,937 [    INFO] [354/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day4.nwb: 2 issues
+2026-12-22 14:36:15,778 [    INFO] [355/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day21.nwb: 2 issues
+2026-12-22 14:36:15,817 [    INFO] [356/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day35.nwb: 2 issues
+2026-12-22 14:36:18,614 [    INFO] [357/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day24.nwb: 2 issues
+2026-12-22 14:36:19,480 [    INFO] [358/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day70-extinction.nwb: 2 issues
+2026-12-22 14:36:19,636 [    INFO] [359/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day36.nwb: 2 issues
+2026-12-22 14:36:19,878 [    INFO] [360/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day67-8s.nwb: 2 issues
+2026-12-22 14:36:19,896 [    INFO] [361/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day11.nwb: 2 issues
+2026-12-22 14:36:20,173 [    INFO] [362/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day10.nwb: 2 issues
+2026-12-22 14:36:20,735 [    INFO] [363/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day20.nwb: 2 issues
+2026-12-22 14:36:21,724 [    INFO] [364/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day69.nwb: 2 issues
+2026-12-22 14:36:24,183 [    INFO] [365/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day42.nwb: 2 issues
+2026-12-22 14:36:24,385 [    INFO] [366/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day2.nwb: 2 issues
+2026-12-22 14:36:25,022 [    INFO] [367/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day16.nwb: 2 issues
+2026-12-22 14:36:25,225 [    INFO] [368/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day17.nwb: 2 issues
+2026-12-22 14:36:25,563 [    INFO] [369/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day18.nwb: 2 issues
+2026-12-22 14:36:25,758 [    INFO] [370/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day37.nwb: 2 issues
+2026-12-22 14:36:25,949 [    INFO] [371/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day7.nwb: 2 issues
+2026-12-22 14:36:26,591 [    INFO] [372/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day9.nwb: 2 issues
+2026-12-22 14:36:29,504 [    INFO] [373/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day32.nwb: 2 issues
+2026-12-22 14:36:29,569 [    INFO] [374/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day34.nwb: 2 issues
+2026-12-22 14:36:30,621 [    INFO] [375/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day25.nwb: 2 issues
+2026-12-22 14:36:30,967 [    INFO] [376/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day19.nwb: 2 issues
+2026-12-22 14:36:31,011 [    INFO] [377/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day68.nwb: 2 issues
+2026-12-22 14:36:31,277 [    INFO] [378/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day43.nwb: 2 issues
+2026-12-22 14:36:31,770 [    INFO] [379/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day27.nwb: 2 issues
+2026-12-22 14:36:31,829 [    INFO] [380/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day29-8s.nwb: 2 issues
+2026-12-22 14:36:34,618 [    INFO] [381/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day39.nwb: 2 issues
+2026-12-22 14:36:34,802 [    INFO] [382/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day31.nwb: 2 issues
+2026-12-22 14:36:35,409 [    INFO] [383/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day22-learned.nwb: 2 issues
+2026-12-22 14:36:36,177 [    INFO] [384/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day28.nwb: 2 issues
+2026-12-22 14:36:36,335 [    INFO] [385/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day8.nwb: 2 issues
+2026-12-22 14:36:36,385 [    INFO] [386/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day75-Poisson-cue.nwb: 2 issues
+2026-12-22 14:36:37,096 [    INFO] [387/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day72.nwb: 2 issues
+2026-12-22 14:36:37,480 [    INFO] [388/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day41.nwb: 2 issues
+2026-12-22 14:36:39,332 [    INFO] [389/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day38.nwb: 2 issues
+2026-12-22 14:36:40,356 [    INFO] [390/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day26.nwb: 2 issues
+2026-12-22 14:36:40,380 [    INFO] [391/428] sub-HJ-FP-M2/sub-HJ-FP-M2_ses-Day77.nwb: 2 issues
+2026-12-22 14:36:41,480 [    INFO] [392/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day11.nwb: 2 issues
+2026-12-22 14:36:41,712 [    INFO] [393/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day25.nwb: 2 issues
+2026-12-22 14:36:42,361 [    INFO] [394/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day15.nwb: 2 issues
+2026-12-22 14:36:42,628 [    INFO] [395/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day28.nwb: OK
+2026-12-22 14:36:42,921 [    INFO] [396/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day50.nwb: OK
+2026-12-22 14:36:45,138 [    INFO] [397/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day20-8s.nwb: 2 issues
+2026-12-22 14:36:45,524 [    INFO] [398/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day21.nwb: 2 issues
+2026-12-22 14:36:45,900 [    INFO] [399/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day27.nwb: OK
+2026-12-22 14:36:46,561 [    INFO] [400/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day14-learned.nwb: 2 issues
+2026-12-22 14:36:47,127 [    INFO] [401/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day29.nwb: OK
+2026-12-22 14:36:47,831 [    INFO] [402/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day48.nwb: OK
+2026-12-22 14:36:48,069 [    INFO] [403/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day3.nwb: 2 issues
+2026-12-22 14:36:48,465 [    INFO] [404/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day26.nwb: 2 issues
+2026-12-22 14:36:50,451 [    INFO] [405/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day41.nwb: OK
+2026-12-22 14:36:50,908 [    INFO] [406/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day8.nwb: 2 issues
+2026-12-22 14:36:51,290 [    INFO] [407/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day47-Poisson-cue.nwb: OK
+2026-12-22 14:36:51,536 [    INFO] [408/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day9.nwb: 2 issues
+2026-12-22 14:36:52,057 [    INFO] [409/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day49.nwb: OK
+2026-12-22 14:36:52,771 [    INFO] [410/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day18.nwb: 2 issues
+2026-12-22 14:36:53,603 [    INFO] [411/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day23.nwb: 2 issues
+2026-12-22 14:36:53,900 [    INFO] [412/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day2.nwb: 2 issues
+2026-12-22 14:36:55,756 [    INFO] [413/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day44.nwb: OK
+2026-12-22 14:36:56,732 [    INFO] [414/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day5.nwb: 2 issues
+2026-12-22 14:36:56,900 [    INFO] [415/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day19.nwb: 2 issues
+2026-12-22 14:36:57,023 [    INFO] [416/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day42.nwb: OK
+2026-12-22 14:36:57,167 [    INFO] [417/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day12.nwb: 2 issues
+2026-12-22 14:36:58,383 [    INFO] [418/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day43-extinction.nwb: OK
+2026-12-22 14:36:59,140 [    INFO] [419/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day10.nwb: 2 issues
+2026-12-22 14:36:59,472 [    INFO] [420/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day13.nwb: 2 issues
+2026-12-22 14:37:01,068 [    INFO] [421/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day24-8s-bgd6s.nwb: 2 issues
+2026-12-22 14:37:01,650 [    INFO] [422/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day16.nwb: 2 issues
+2026-12-22 14:37:02,196 [    INFO] [423/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day17.nwb: 2 issues
+2026-12-22 14:37:02,263 [    INFO] [424/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day40-8s.nwb: OK
+2026-12-22 14:37:02,852 [    INFO] [425/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day6.nwb: 2 issues
+2026-12-22 14:37:03,108 [    INFO] [426/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day1.nwb: 2 issues
+2026-12-22 14:37:04,166 [    INFO] [427/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day7.nwb: 2 issues
+2026-12-22 14:37:04,362 [    INFO] [428/428] sub-HJ-FP-M7/sub-HJ-FP-M7_ses-Day22.nwb: 2 issues
+2026-12-22 14:37:05,899 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1058
+By severity:
+  WARNING: 630
+  INFO: 428
+By validator:
+  nwbinspector: 630
+  dandi: 428
+By standard:
+  N/A: 630
+  DANDI-LAYOUT: 428
+2026-12-22 14:37:05,902 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.30.56Z-3766.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-22 14:37:06,754 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.37.06Z-96226.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000351/000351/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000351/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-22T14:37:11+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 000351 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000351 --output ./derivatives bash './code/run.sh' '.' '000351' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000351/draft/dandiset.yaml?versionId=znwPV1Mwh.IWNoeYUe3QJPgoCcHlUaAX'
+Log files location: ./logs/duct_
+Wall Clock Time: 379.533 sec
+Memory Peak Usage (RSS): 4.7 GB
+Memory Average Usage (RSS): 2.6 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 208.3 GB
+Memory Peak Percentage: 27.40%
+Memory Average Percentage: 14.64%
+CPU Peak Usage: 478.70%
+Average CPU Usage: 201.18%
+
